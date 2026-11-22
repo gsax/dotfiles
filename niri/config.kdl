@@ -56,7 +56,7 @@ hotkey-overlay {
 }
 
 prefer-no-csd
-screenshot-path "~/Pictures/Screenshots/%Y-%m-%dT%H:%M:%S.png"
+screenshot-path "~/Pictures/Screenshots/%Y%m%dT%H%M%S.png"
 
 overview {
     backdrop-color "#181a26"
